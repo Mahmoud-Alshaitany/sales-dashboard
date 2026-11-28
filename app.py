@@ -10,7 +10,7 @@ st.set_page_config(page_title="Sales Analysis and Forecasting System", layout="w
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv(r"D:\project\data\superstore_clean.csv", encoding="utf-8-sig")
+    df = pd.read_csv(r"superstore_clean.csv", encoding="utf-8-sig")
     df.columns = (
         df.columns.str.strip()
         .str.replace(" ", "_")
